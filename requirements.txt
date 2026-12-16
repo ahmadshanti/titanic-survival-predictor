@@ -1,0 +1,7 @@
+pandas
+numpy
+matplotlib
+joblib
+jupyter
+streamlit
+scikit-learn==1.10.0
